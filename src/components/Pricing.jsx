@@ -121,13 +121,13 @@ export default function Pricing() {
             </div>
 
             <footer className='footer'>
-                <p>© {new Date().getFullYear()} Shutr • Built by f0rk_it🌵</p>
+                <p>© {new Date().getFullYear()} Shutr • Built by muh33z🌵</p>
 
                 <div className='social_icons'>
-                    <a href="https://github.com/f0rk-it" target='_blank' rel='noopener noreferrer' aria-label='GitHub'>
+                    <a href="https://github.com/muh33z" target='_blank' rel='noopener noreferrer' aria-label='GitHub'>
                         <FiGithub className='icon' />
                     </a>
-                    <a href="https://x.com/f0rk_it" target='_blank' rel='noopener noreferrer' aria-label='Twitter/X'>
+                    <a href="https://x.com/muh33z" target='_blank' rel='noopener noreferrer' aria-label='Twitter/X'>
                         <FaXTwitter className='icon' />
                     </a>
                     <a href="https://api.whatsapp.com/send?phone=2349132135506" target='_blank' rel='noopener noreferrer' aria-label='WhatsApp'>
